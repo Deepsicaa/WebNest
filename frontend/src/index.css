@@ -1,0 +1,287 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: #faf9f6;
+    color: #2d2926;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: #ddd7f8;
+    color: #2d2926;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #f5f0e8; }
+  ::-webkit-scrollbar-thumb { background: #c4b8f0; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #8b7ec8; }
+}
+
+@layer components {
+
+  /* ── Cards ─────────────────────────────────────────── */
+  .card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 2px 12px rgba(45,41,38,0.07);
+    border: 1px solid rgba(45,41,38,0.05);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+  }
+  .card:hover {
+    box-shadow: 0 8px 30px rgba(45,41,38,0.12);
+    transform: translateY(-4px);
+  }
+
+  /* ── Glass (light) ─────────────────────────────────── */
+  .glass {
+    background: rgba(255,255,255,0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.85);
+  }
+
+  /* ── Buttons ───────────────────────────────────────── */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem 1.4rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    background: linear-gradient(135deg, #8b7ec8, #b56fa8);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(139,126,200,0.35);
+    border: none;
+    letter-spacing: 0.01em;
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 24px rgba(139,126,200,0.45);
+  }
+  .btn-primary:active { transform: scale(0.98); }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem 1.4rem;
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    background: #fff;
+    color: #7261b0;
+    border: 1.5px solid #c4b8f0;
+    box-shadow: 0 2px 8px rgba(139,126,200,0.12);
+  }
+  .btn-secondary:hover {
+    background: #f8f6ff;
+    border-color: #8b7ec8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(139,126,200,0.2);
+  }
+
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1.1rem;
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: transparent;
+    color: #7a6e68;
+    border: none;
+  }
+  .btn-ghost:hover {
+    background: rgba(45,41,38,0.06);
+    color: #2d2926;
+  }
+
+  /* ── Inputs ────────────────────────────────────────── */
+  .input-field {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border-radius: 14px;
+    font-size: 0.9rem;
+    color: #2d2926;
+    background: #fff;
+    border: 1.5px solid #e8e2da;
+    outline: none;
+    transition: all 0.25s ease;
+    font-family: 'Inter', sans-serif;
+  }
+  .input-field::placeholder { color: #b0a8a2; }
+  .input-field:focus {
+    border-color: #c4b8f0;
+    box-shadow: 0 0 0 3px rgba(196,184,240,0.25);
+    background: #fefeff;
+  }
+
+  /* ── Pill Input (search) ───────────────────────────── */
+  .input-pill {
+    width: 100%;
+    padding: 0.65rem 1.2rem;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    color: #2d2926;
+    background: #fff;
+    border: 1.5px solid #e8e2da;
+    outline: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 8px rgba(45,41,38,0.06);
+  }
+  .input-pill::placeholder { color: #b0a8a2; }
+  .input-pill:focus {
+    border-color: #c4b8f0;
+    box-shadow: 0 0 0 3px rgba(196,184,240,0.2), 0 4px 16px rgba(45,41,38,0.08);
+  }
+
+  /* ── Text ──────────────────────────────────────────── */
+  .text-display {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .text-display-italic {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, #8b7ec8 0%, #e8784e 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .gradient-text-soft {
+    background: linear-gradient(135deg, #7261b0, #c4607a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ── Category Badge ────────────────────────────────── */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+
+  /* ── Divider ───────────────────────────────────────── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #e8e2da, transparent);
+  }
+
+  /* ── Section wrapper ───────────────────────────────── */
+  .section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+}
+
+/* ── Paper texture overlay ─────────────────────────────── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+  opacity: 0.6;
+}
+
+/* ── Blob blurs ─────────────────────────────────────────── */
+.blob {
+  position: absolute;
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  filter: blur(60px);
+  opacity: 0.45;
+  pointer-events: none;
+  animation: blob 14s ease-in-out infinite;
+}
+.blob-lavender { background: #ddd7f8; animation-delay: 0s; }
+.blob-peach    { background: #fcd5be; animation-delay: -5s; }
+.blob-sage     { background: #c5e0cb; animation-delay: -10s; }
+.blob-sky      { background: #c0d8fc; animation-delay: -3s; }
+.blob-rose     { background: #ffccd6; animation-delay: -7s; }
+
+@keyframes blob {
+  0%,100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; transform: translate(0,0) scale(1); }
+  33%     { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; transform: translate(20px,-15px) scale(1.04); }
+  66%     { border-radius: 50% 60% 30% 60% / 40% 50% 60% 50%; transform: translate(-15px,12px) scale(0.97); }
+}
+
+/* ── Shimmer skeleton ───────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position:  600px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #f0ece6 25%, #faf7f3 50%, #f0ece6 75%);
+  background-size: 600px 100%;
+  animation: shimmer 1.6s infinite linear;
+  border-radius: 8px;
+}
+
+/* ── Shelf row (category section) ───────────────────────── */
+.shelf-row::after {
+  content: '';
+  display: block;
+  height: 6px;
+  background: linear-gradient(to right, transparent, #e8e2da 20%, #d8d0c8 50%, #e8e2da 80%, transparent);
+  border-radius: 3px;
+  margin-top: 2px;
+  opacity: 0.7;
+}
+
+/* ── Animated hero gradient ─────────────────────────────── */
+.hero-animated-bg {
+  background: linear-gradient(-45deg, #f8f6ff, #faf9f6, #fff7f3, #f0fdf8, #f8f6ff);
+  background-size: 400% 400%;
+  animation: gradientShift 18s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%   { background-position: 0%   50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0%   50%; }
+}
+
+/* ── Trending badge pulse glow ──────────────────────────── */
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(232,120,78,0.4); }
+  50%       { box-shadow: 0 0 0 6px rgba(232,120,78,0); }
+}
+.badge-trending {
+  animation: pulseGlow 2.4s ease-in-out infinite;
+}
+
+/* ── Shimmer on hover for cards ─────────────────────────── */
+@keyframes cardShimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}

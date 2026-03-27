@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//Users/deepika/WebLibrary/**)",
+      "Bash(done)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(mvn compile:*)",
+      "Bash(java -version)",
+      "Read(//Users/deepika/.m2/wrapper/dists/**)",
+      "Read(//usr/local/**)",
+      "Bash(/Users/deepika/.m2/wrapper/dists/apache-maven-3.9.14-bin/1cb7fhup6b5n3bed6kckbrnspv/apache-maven-3.9.14/bin/mvn compile:*)",
+      "Bash(brew services:*)",
+      "Bash(curl -s http://localhost:8080/api/websites/trending)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s http://localhost:8080/api/websites)",
+      "Bash(python3 -c \"import json,sys; data=json.load\\(sys.stdin\\); print\\(f''''Total: {len\\(data\\)} websites''''\\); [print\\(f''''  - {w[\"\"name\"\"]} \\({w[\"\"category\"\"]}\\)''''\\) for w in data[:10]]\")",
+      "Bash(mongosh weblibrary:*)",
+      "Bash(mongo weblibrary:*)",
+      "Bash(python3 -c \"import json,sys; data=json.load\\(sys.stdin\\); print\\(f''''Websites in DB: {len\\(data\\)}''''\\); [print\\(f''''  {w[\"\"name\"\"]} — {w[\"\"category\"\"]}''''\\) for w in data]\")",
+      "Bash(npm list:*)",
+      "Bash(wc -l /Users/deepika/WebLibrary/frontend/src/pages/*.jsx)",
+      "Bash(mvn -version)",
+      "Bash(npm -v)",
+      "Bash(git add:*)",
+      "Bash(git rm:*)",
+      "Bash(git commit -m \"Initial commit: WebNest full-stack app:*)"
+    ]
+  }
+}
