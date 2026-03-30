@@ -90,17 +90,13 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 gap-4">
 
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2.5 flex-shrink-0 group">
+          <Link to="/" className="flex items-center flex-shrink-0 group">
             <motion.div
-              whileHover={{ rotate: -10, scale: 1.12 }}
+              whileHover={{ scale: 1.08 }}
               transition={{ type: 'spring', stiffness: 320, damping: 14 }}
             >
               <WebNestLogo size="sm" />
             </motion.div>
-            <div className="hidden sm:block">
-              <span className="font-display font-bold text-lg text-ink">Web</span>
-              <span className="font-display font-bold text-lg gradient-text">Nest</span>
-            </div>
           </Link>
 
           {/* Search bar */}

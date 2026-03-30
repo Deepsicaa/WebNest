@@ -63,12 +63,8 @@ export default function Login() {
 
             {/* Logo */}
             <div className="text-center mb-7">
-              <Link to="/" className="inline-flex items-center gap-2 mb-5">
+              <Link to="/" className="inline-flex items-center mb-5">
                 <WebNestLogo size="md" />
-                <span className="font-display font-bold text-xl">
-                  <span className="text-ink">Web</span>
-                  <span className="gradient-text">Nest</span>
-                </span>
               </Link>
               <h1 className="font-display text-2xl font-bold text-ink">Welcome back</h1>
               <p className="text-ink-muted text-sm mt-1">Sign in to your library</p>

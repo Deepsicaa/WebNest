@@ -63,11 +63,8 @@ export default function Register() {
 
             {/* Logo + title */}
             <div className="text-center mb-6">
-              <Link to="/" className="inline-flex items-center gap-2 mb-4">
+              <Link to="/" className="inline-flex items-center mb-4">
                 <WebNestLogo size="md" />
-                <span className="font-display font-bold text-xl">
-                  <span className="text-ink">Web</span><span className="gradient-text">Nest</span>
-                </span>
               </Link>
               <h1 className="font-display text-2xl font-bold text-ink">
                 {step === 1 ? 'Create Your Library' : 'Your Interests'}

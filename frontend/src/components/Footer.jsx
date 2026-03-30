@@ -109,14 +109,10 @@ export default function Footer() {
 
           {/* Brand column */}
           <div className="md:col-span-2">
-            <Link to="/" className="inline-flex items-center gap-2.5 mb-5 group">
-              <motion.div whileHover={{ rotate: -8, scale: 1.1 }} transition={{ type: 'spring', stiffness: 300 }}>
+            <Link to="/" className="inline-flex items-center mb-5 group">
+              <motion.div whileHover={{ scale: 1.08 }} transition={{ type: 'spring', stiffness: 300 }}>
                 <WebNestLogo size="sm" />
               </motion.div>
-              <span className="font-display font-bold text-xl">
-                <span className="text-gray-700">Web</span>
-                <span style={{ background: 'linear-gradient(135deg,#8b7ec8,#e8784e)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Nest</span>
-              </span>
             </Link>
 
             <p className="text-sm leading-relaxed mb-6 max-w-xs" style={{ color: '#9b8ec4' }}>
